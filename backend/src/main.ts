@@ -52,6 +52,16 @@ async function bootstrap() {
   const document = SwaggerModule.createDocument(app, swaggerConfig);
   SwaggerModule.setup('docs', app, document);
 
+  const httpInstance = app.getHttpAdapter().getInstance();
+  httpInstance.get('/', (_req: any, res: any) => res.redirect(302, '/docs'));
+  httpInstance.get('/health', (_req: any, res: any) =>
+    res.json({
+      status: 'OK',
+      service: 'Los 5 Mosqueteros API',
+      timestamp: new Date().toISOString(),
+    }),
+  );
+
   const port = process.env.PORT || 3000;
   await app.listen(port);
 
