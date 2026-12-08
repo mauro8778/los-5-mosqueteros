@@ -11,6 +11,10 @@
 [![Mercado Pago](https://img.shields.io/badge/Mercado_Pago-Checkout_Pro-009EE3?style=flat-square&logo=mercadopago&logoColor=white)](https://www.mercadopago.com.ar/)
 [![Socket.io](https://img.shields.io/badge/Socket.io-4.8-010101?style=flat-square&logo=socket.io&logoColor=white)](https://socket.io/)
 [![Docker](https://img.shields.io/badge/Docker-Multi--stage-2496ED?style=flat-square&logo=docker&logoColor=white)](https://www.docker.com/)
+[![Swagger](https://img.shields.io/badge/Swagger-OpenAPI_3.0-85EA2D?style=flat-square&logo=swagger&logoColor=black)](https://los-5-mosqueteros-api.onrender.com/docs)
+
+> 🚀 **Live API & Swagger Docs:** https://los-5-mosqueteros-api.onrender.com/docs  
+> 💚 **Healthcheck:** https://los-5-mosqueteros-api.onrender.com/health *(Render Free tier puede tardar ~30–50s en despertar tras inactividad)*
 
 **Los 5 Mosqueteros** es una plataforma fullstack empresarial orientada al rescate, protección y bienestar animal. Integra una aplicación web moderna (React + Vite + Tailwind) y un backend de alto rendimiento (NestJS + Prisma + PostgreSQL) con un **motor etológico de evaluación de compatibilidad de adopciones con Inteligencia Artificial (Google Gemini)**, tienda solidaria con checkout de Mercado Pago, turnos veterinarios y chat en tiempo real por WebSockets.
 
